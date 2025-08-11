@@ -1,0 +1,32 @@
+# Dépendances principales pour l'orchestrateur LangGraph
+langgraph>=0.2.0
+langchain>=0.2.0
+langchain-google-genai>=0.1.0
+langchain-core>=0.2.0
+
+# IA et ML
+google-generativeai>=0.8.0
+tensorflow>=2.15.0
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+librosa>=0.10.0
+numpy>=1.24.0
+
+# Audio et vidéo
+moviepy>=1.0.3
+speech-recognition>=3.10.0
+yt-dlp>=2023.12.0
+
+# Utilitaires
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+fastapi>=0.104.0
+uvicorn>=0.24.0
+
+# Base de données et stockage
+chromadb>=0.4.0
+langchain-ollama>=0.1.0
+
+# Threading et async
+asyncio-mqtt>=0.16.0
+
